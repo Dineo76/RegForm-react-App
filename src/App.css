@@ -1,0 +1,48 @@
+body{
+  background-color: #81ccee;
+  
+}
+
+form {
+  width: 60%;              
+  max-width: 600px;        
+  min-width: 350px;        
+  margin: 60px auto;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+  font-family: Arial, sans-serif;
+}
+
+form input,
+form select {
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 18px;
+  background: #007bff;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #005fcc;
+}
+
+p {
+  margin-top: 20px;
+  text-align: center;
+  font-weight: bold;
+}
